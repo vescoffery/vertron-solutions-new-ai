@@ -42,35 +42,35 @@ export default function LeadForm() {
         name="full-name"
         placeholder="Full Name"
         required
-        className="w-full bg-zinc-900 border border-white/10 text-white placeholder:text-white/60 p-4 rounded-2xl focus:outline-none focus:border-[#67e8f9]"
+        className="w-full bg-white border border-[#DCE3EB] text-[#0B2545] placeholder:text-[#4A5A70] p-4 rounded-2xl focus:outline-none focus:border-[#0B7FE0]"
       />
       <input
         type="email"
         name="work-email"
         placeholder="Work Email"
         required
-        className="w-full bg-zinc-900 border border-white/10 text-white placeholder:text-white/60 p-4 rounded-2xl focus:outline-none focus:border-[#67e8f9]"
+        className="w-full bg-white border border-[#DCE3EB] text-[#0B2545] placeholder:text-[#4A5A70] p-4 rounded-2xl focus:outline-none focus:border-[#0B7FE0]"
       />
       <textarea
         name="message"
         placeholder="Tell us about your current operations and automation goals..."
         required
         rows={6}
-        className="w-full bg-zinc-900 border border-white/10 text-white placeholder:text-white/60 p-4 rounded-3xl focus:outline-none focus:border-[#67e8f9] resize-y"
+        className="w-full bg-white border border-[#DCE3EB] text-[#0B2545] placeholder:text-[#4A5A70] p-4 rounded-3xl focus:outline-none focus:border-[#0B7FE0] resize-y"
       />
       <button
         type="submit"
         disabled={status === 'loading'}
-        className="w-full px-10 py-5 bg-white text-[#0A0A0F] font-semibold rounded-3xl text-xl hover:bg-[#67e8f9] transition-all flex items-center justify-center gap-x-3 mt-2 disabled:opacity-70 disabled:cursor-not-allowed"
+        className="w-full px-10 py-5 bg-[#0B7FE0] text-white font-semibold rounded-3xl text-xl hover:bg-[#0968B8] transition-all flex items-center justify-center gap-x-3 mt-2 disabled:opacity-70 disabled:cursor-not-allowed"
       >
-        {status === 'loading' ? 'Sending...' : 'Request Strategy Call'} <ArrowRight className="inline" />
+        {status === 'loading' ? 'Sending...' : 'Send Message'} <ArrowRight className="inline" />
       </button>
 
       {status === 'success' && (
-        <p className="text-[#67e8f9] text-center">Thank you! We’ll reach out within 24 hours.</p>
+        <p className="text-[#0B7FE0] text-center">Thank you! We’ll reach out within 24 hours.</p>
       )}
       {status === 'error' && (
-        <p className="text-red-400 text-center">Something went wrong. Please try again or email us directly.</p>
+        <p className="text-[#C2410C] text-center">Something went wrong. Please try again or email us directly.</p>
       )}
     </form>
   );
