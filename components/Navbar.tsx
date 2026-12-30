@@ -8,6 +8,7 @@ import { LogoLockup } from '@/components/Logo'
 
 const NAV = [
   { label: 'How It Works', href: '/#how-it-works' },
+  { label: 'New Kits', href: '/#customer-care-kits' },
   { label: 'Trades', href: '/#trades' },
   { label: 'Pricing', href: '/#pricing' },
   { label: 'Tutorial', href: '/#tutorial' },
@@ -24,7 +25,7 @@ export default function Navbar() {
       if (e.key === 'Escape') setOpen(false)
     }
     const onResize = () => {
-      if (window.innerWidth >= 1024) setOpen(false)
+      if (window.innerWidth >= 1280) setOpen(false)
     }
     document.addEventListener('keydown', onKey)
     window.addEventListener('resize', onResize)
@@ -41,7 +42,7 @@ export default function Navbar() {
           <LogoLockup />
         </Link>
 
-        <div className="hidden lg:flex items-center gap-x-8 text-sm font-medium text-[#0B2545]">
+        <div className="hidden xl:flex items-center gap-x-6 2xl:gap-x-8 whitespace-nowrap text-sm font-medium text-[#0B2545]">
           {NAV.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-[#0B7FE0] transition-colors">
               {item.label}
@@ -68,7 +69,7 @@ export default function Navbar() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((v) => !v)}
-            className="lg:hidden p-2 rounded-xl border border-[#C5D0DC] text-[#0B2545] hover:bg-[#F4F7FB] transition-colors"
+            className="xl:hidden p-2 rounded-xl border border-[#C5D0DC] text-[#0B2545] hover:bg-[#F4F7FB] transition-colors"
           >
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -77,8 +78,8 @@ export default function Navbar() {
 
       <div
         id="mobile-menu"
-        className={`lg:hidden overflow-hidden bg-white border-t border-[#DCE3EB] transition-[max-height,opacity] duration-300 ease-out ${
-          open ? 'max-h-[32rem] opacity-100' : 'max-h-0 opacity-0 border-t-transparent'
+        className={`xl:hidden overflow-hidden bg-white border-t border-[#DCE3EB] transition-[max-height,opacity] duration-300 ease-out ${
+          open ? 'max-h-[36rem] opacity-100' : 'max-h-0 opacity-0 border-t-transparent'
         }`}
         aria-hidden={!open}
       >

@@ -1,5 +1,6 @@
 import { ArrowRight, Check, Mail, MapPin, PlayCircle } from 'lucide-react'
 import Navbar from '@/components/Navbar'
+import CustomerCareKits from '@/components/CustomerCareKits'
 import Reveal from '@/components/Reveal'
 import TutorialEmbed from '@/components/TutorialEmbed'
 import SocialLinks from '@/components/SocialLinks'
@@ -219,8 +220,11 @@ export default function HomePage() {
         </Reveal>
       </section>
 
+      {/* Customer care kits */}
+      <CustomerCareKits />
+
       {/* Trades */}
-      <section id="trades" className="scroll-mt-20 border-t border-[#DCE3EB]">
+      <section id="trades" className="scroll-mt-20 border-t border-[#DCE3EB] bg-[#F4F7FB]">
         <Reveal>
         <div className="max-w-screen-2xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
           <SectionHeader label="TRADES WE SERVE" title="Built for home service pros." />
@@ -244,7 +248,7 @@ export default function HomePage() {
       </section>
 
       {/* Pricing */}
-      <section id="pricing" className="scroll-mt-20 border-t border-[#DCE3EB] bg-[#F4F7FB]">
+      <section id="pricing" className="scroll-mt-20 border-t border-[#DCE3EB]">
         <Reveal>
         <div className="max-w-screen-2xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
           <SectionHeader label="PRICING" title="Choose how hands-on you want to be." />
@@ -355,7 +359,7 @@ export default function HomePage() {
       </section>
 
       {/* Tutorial */}
-      <section id="tutorial" className="scroll-mt-20 border-t border-[#DCE3EB]">
+      <section id="tutorial" className="scroll-mt-20 border-t border-[#DCE3EB] bg-[#F4F7FB]">
         <Reveal>
         <div className="max-w-screen-2xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
@@ -378,7 +382,7 @@ export default function HomePage() {
       </section>
 
       {/* FAQ */}
-      <section id="faq" className="scroll-mt-20 border-t border-[#DCE3EB] bg-[#F4F7FB]">
+      <section id="faq" className="scroll-mt-20 border-t border-[#DCE3EB]">
         <Reveal>
         <div className="max-w-screen-2xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
           <div className="grid lg:grid-cols-12 gap-10">

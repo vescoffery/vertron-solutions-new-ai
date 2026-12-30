@@ -24,6 +24,7 @@ export default function Footer() {
             <li><a href={LINKS.doneForYou} className="hover:text-[#0B7FE0] transition-colors">Done-For-You Setup</a></li>
             <li><a href={LINKS.carePlan} className="hover:text-[#0B7FE0] transition-colors">Automation Care Plan</a></li>
             <li><a href={LINKS.diyKit} className="hover:text-[#0B7FE0] transition-colors">Missed-Call Text-Back Kit</a></li>
+            <li><Link href="/#customer-care-kits" className="hover:text-[#0B7FE0] transition-colors">Customer Care Kits</Link></li>
             <li><a href={LINKS.allProducts} className="hover:text-[#0B7FE0] transition-colors">All products</a></li>
             <li><Link href="/custom-automation" className="hover:text-[#0B7FE0] transition-colors">Custom Automation</Link></li>
           </ul>

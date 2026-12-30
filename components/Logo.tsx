@@ -9,7 +9,7 @@ export function LogoLockup({ className = '' }: { className?: string }) {
         alt=""
         width={457}
         height={480}
-        className="h-10 sm:h-11 w-auto"
+        className="h-8 min-[360px]:h-10 sm:h-11 w-auto"
         decoding="async"
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -18,7 +18,7 @@ export function LogoLockup({ className = '' }: { className?: string }) {
         alt="Vertron Solutions"
         width={1025}
         height={240}
-        className="h-7 sm:h-8 w-auto"
+        className="h-[22px] min-[360px]:h-7 sm:h-8 w-auto"
         decoding="async"
       />
     </span>
