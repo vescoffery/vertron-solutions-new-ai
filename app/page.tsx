@@ -354,6 +354,12 @@ export default function HomePage() {
             </a>
             .
           </p>
+          <p className="mt-4 text-sm text-[#3B4A60]">
+            Already ordered setup?{' '}
+            <a href="/intake" className="font-semibold text-[#0968B8] underline underline-offset-2">
+              Fill out your intake form
+            </a>
+          </p>
         </div>
         </Reveal>
       </section>

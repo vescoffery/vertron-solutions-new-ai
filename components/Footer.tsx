@@ -45,6 +45,7 @@ export default function Footer() {
             <li><a href={LINKS.email} className="hover:text-[#0B7FE0] transition-colors break-all">{EMAIL_ADDRESS}</a></li>
             <li><a href={LINKS.tutorial} className="hover:text-[#0B7FE0] transition-colors">Setup tutorial on YouTube</a></li>
             <li><a href={LINKS.doneForYouPage} className="hover:text-[#0B7FE0] transition-colors">How Done-For-You works</a></li>
+            <li><Link href="/intake" className="text-sm hover:text-[#0B7FE0] transition-colors">Already ordered setup? Fill out your intake form</Link></li>
             <li><a href={LINKS.shopify} className="hover:text-[#0B7FE0] transition-colors">Shop on Shopify</a></li>
             <li><a href={LINKS.gumroad} className="hover:text-[#0B7FE0] transition-colors">Shop on Gumroad</a></li>
           </ul>
